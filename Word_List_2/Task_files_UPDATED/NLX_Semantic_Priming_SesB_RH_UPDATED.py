@@ -364,7 +364,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     """
     # enter 'rush' mode (raise CPU priority)
     if not PILOTING:
-        core.rush(enable=True)
+        core.rush(True, realtime=True)
     # mark experiment as started
     thisExp.status = STARTED
     # make sure window is set to foreground to prevent losing focus
@@ -1840,7 +1840,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # mark experiment as finished
     endExperiment(thisExp, win=win)
     # end 'rush' mode
-    core.rush(enable=False)
+    core.rush(False, realtime=False)
 
 
 def saveData(thisExp):
