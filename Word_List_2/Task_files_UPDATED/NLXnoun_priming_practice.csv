@@ -1,0 +1,13 @@
+﻿Prime,Mask,Target,T_category,CorrectResp_RH,CorrectResp_LH,RestDuration
+bandage,#######,CYNICISM,practice_w,k,a,1000
+date,####,BIRTHDAY,practice_w,k,a,1250
+barn,####,MANNER,practice_w,k,a,1500
+archer,######,BOW,practice_w,k,a,1000
+ban,###,SHEET,practice_w,k,a,1250
+log,###,FOOD,practice_w,k,a,1500
+kingdom,#######,YEACE,practice_nw,l,s,1000
+insect,######,STILD,practice_nw,l,s,1250
+matter,######,ORINCIATION,practice_nw,l,s,1500
+pocket,######,FRON,practice_nw,l,s,1000
+rod,###,PRACE,practice_nw,l,s,1250
+time,####,CERHAIN,practice_nw,l,s,1500
